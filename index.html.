@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Public Waste Monitoring</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f7f2;
+            color: #263b2c;
+        }
+
+        header {
+            background: #176b3a;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        nav {
+            background: #104d2b;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .container {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            margin: 15px auto;
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 400px;
+            box-shadow: 0 2px 8px #cccccc;
+        }
+
+        button {
+            background: #176b3a;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Public Waste Monitoring</h1>
+    <p>Clean Streets, Healthy Communities</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+</nav>
+
+<div class="container" id="home">
+    <h2>Welcome!</h2>
+    <p>Report waste, track complaints and help keep your city clean.</p>
+
+    <div class="card" id="features">
+        <h3>Report Garbage</h3>
+        <p>Submit a complaint about waste in your area.</p>
+        <button>Report Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Live Location</h3>
+        <p>Find your location to report garbage accurately.</p>
+        <button>Get Location</button>
+    </div>
+
+    <div class="card">
+        <h3>AI Waste Detection</h3>
+        <p>Identify garbage using artificial intelligence.</p>
+    </div>
+
+    <div class="card" id="about">
+        <h3>About Our Project</h3>
+        <p>Technology for a cleaner and smarter community.</p>
+    </div>
+</div>
+
+</body>
+</html>
